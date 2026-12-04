@@ -57,3 +57,19 @@ struct CheckedDivision
         return total / (divisor + 0.0);
     }
 };
+
+// divisors which consist only of constants keep the plain operator, also when the compiler does not fold them
+const bool USE_HALF = true;
+const uint16 NUM_UNITS = 100;
+const uint16 UNITS_PER_ITEM = NUM_UNITS / (USE_HALF ? 2 : 4);
+const uint16 UNITS_LEFT = NUM_UNITS % (USE_HALF ? 3 : 5);
+
+choice SelectedByConstant(uint16 selector) on selector
+{
+    case UNITS_PER_ITEM:
+        uint8 small;
+    case NUM_UNITS / (USE_HALF ? 3 : 5):
+        uint16 large;
+    default:
+        uint32 other;
+};
