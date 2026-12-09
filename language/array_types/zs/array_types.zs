@@ -4,6 +4,7 @@ package array_types;
 
 import array_types.arrays_mapping.*;
 import array_types.auto_array_bitfield_param.*;
+import array_types.auto_array_empty_compounds.*;
 import array_types.auto_array_struct_recursion.*;
 import array_types.auto_array_subtyped_uint8.*;
 import array_types.auto_array_uint8.*;
