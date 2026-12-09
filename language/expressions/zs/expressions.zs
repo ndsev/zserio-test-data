@@ -4,6 +4,7 @@ import expressions.array_type.*;
 import expressions.bitmask_type.*;
 import expressions.cast_uint64_to_uint8.*;
 import expressions.cast_uint8_to_uint64.*;
+import expressions.checked_division.*;
 import expressions.const_type.*;
 import expressions.division_operator.*;
 import expressions.enumeration_type.*;
